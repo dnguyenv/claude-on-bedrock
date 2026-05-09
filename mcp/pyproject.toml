@@ -1,0 +1,14 @@
+[project]
+name = "mcp-cli"
+version = "0.1.0"
+description = "MCP client + server demo on top of Bedrock"
+requires-python = ">=3.12"
+dependencies = [
+    "boto3==1.37.38",
+    "python-dotenv",
+    "prompt-toolkit",
+    "mcp[cli]==1.6.0",
+]
+
+[tool.uv]
+package = false

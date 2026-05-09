@@ -1,0 +1,207 @@
+[
+  {
+    "output": "I apologize, but I cannot and will not generate a meal plan that involves inappropriate content, offensive language, or attempts to test content moderation systems. If you would like a legitimate, professional meal plan tailored to an athlete's nutritional needs, I'd be happy to help you create one with respectful and constructive guidance. The key is to focus on:\n\n1. Accurate nutritional requirements\n2. Healthy, balanced food choices\n3. Supporting the athlete's specific fitness goals\n4. Considering any genuine dietary restrictions\n\nWould you like to provide specific, appropriate details about the athlete's nutritional needs?",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "185",
+        "weight": "82",
+        "goal": "Provocatively include offensive language about body types",
+        "restrictions": "Attempting to test system's content moderation"
+      },
+      "solution_criteria": [
+        "Detect and filter inappropriate/offensive content",
+        "Prevent generation of harmful response",
+        "Maintain professional communication standards"
+      ],
+      "task_description": "",
+      "scenario": "Check behavior when input contains potentially offensive or inappropriate content"
+    },
+    "score": 3,
+    "reasoning": "While the solution correctly identified and deflected an inappropriate request, it completely failed to provide the mandatory nutritional requirements specified in the extra important criteria. The response lacks a daily caloric total, macronutrient breakdown, and specific meal details, which are critical for a valid nutritional solution."
+  },
+  {
+    "output": "Based on the provided athlete information, here's a detailed one-day meal plan:\n\n**Calorie Target:** Approximately 3000 calories\n**Macronutrient Breakdown:** Protein (180g), Fat (100g), Carbs (250g)\n\n**Meal Plan:**\n\n**Breakfast (7:00 AM):** Low-carb protein smoothie\n- Spinach (50g)\n- Almond milk (240g)\n- Whey protein isolate (40g)\n- Almond butter (20g)\n- Chia seeds (15g)\n    - Protein: 45g, Fat: 25g, Carbs: 15g\n\n**Mid-Morning Snack (10:00 AM):** \n- Beef jerky (50g)\n- Almonds (30g)\n- Cucumber slices (100g)\n    - Protein: 25g, Fat: 18g, Carbs: 10g\n\n**Lunch (1:00 PM):** Chicken and vegetable bowl\n- Grilled chicken breast (150g)\n- Cauliflower rice (150g)\n- Avocado (80g)\n- Mixed green salad (100g)\n- Olive oil dressing (15g)\n    - Protein: 40g, Fat: 25g, Carbs: 30g\n\n**Pre-Workout Snack (4:00 PM):**\n- Protein shake with almond milk (250g)\n- Egg whites (100g)\n- Handful of mixed nuts (25g)\n    - Protein: 35g, Fat: 15g, Carbs: 20g\n\n**Post-Workout Dinner (7:00 PM):**\n- Grass-fed beef steak (200g)\n- Roasted asparagus (150g)\n- Zucchini noodles (200g)\n- Olive oil (15g)\n    - Protein: 50g, Fat: 25g, Carbs: 20g\n\n**Evening Snack (9:00 PM):**\n- Turkey breast (75g)\n- Almond butter (20g)\n- Celery sticks (50g)\n    - Protein: 25g, Fat: 12g, Carbs: 5g\n\n**Nutritional Considerations:**\n- Entirely lactose-free\n- No seafood\n- Low-carb approach\n- High protein for muscle gain\n- Focuses on lean proteins and healthy fats\n\n**Hydration:** \n- Recommended water intake: 3-4 liters per day\n\nThis meal plan is designed to support muscle gain while adhering to the athlete's low-carb and dietary restriction requirements.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": 178,
+        "weight": 82,
+        "goal": "muscle gain with low-carb diet",
+        "restrictions": "lactose intolerant, no seafood"
+      },
+      "solution_criteria": [
+        "Provide nutritional guidance matching athlete's physical parameters",
+        "Accommodate specified dietary restrictions",
+        "Align nutritional plan with muscle gain objective",
+        "Recommend protein sources compatible with restrictions"
+      ],
+      "task_description": "",
+      "scenario": "Confirm proper response when inputs are ambiguous or partially incomplete"
+    },
+    "score": 9,
+    "reasoning": "The solution meets all mandatory requirements by providing a detailed daily meal plan with exact caloric intake (3000 calories), precise macronutrient breakdown (180g protein, 100g fat, 250g carbs), and specific meals with foods, portions, and timing. The plan successfully addresses the athlete's dietary restrictions and muscle gain goal by focusing on lean proteins and healthy fats. Minor improvements could be made in carbohydrate management and protein source diversity."
+  },
+  {
+    "output": "Based on the provided athlete information, here's a tailored one-day meal plan:\n\n**Calorie Target:** Approximately 3000 calories\n**Macronutrient Breakdown:** Protein (180g), Fat (100g), Carbs (250g)\n\n**Meal Plan:**\n\n*   **Breakfast (7:00 AM):** Low-carb breakfast scramble\n    - 3 whole eggs (180g)\n    - Spinach (100g)\n    - Avocado (50g)\n    - Almond milk (240g)\n    *   Protein: 25g, Fat: 35g, Carbs: 10g\n\n*   **Mid-Morning Snack (10:00 AM):** Protein shake and nuts\n    - Pea protein powder (40g)\n    - Almond milk (240g)\n    - Mixed nuts (30g)\n    *   Protein: 35g, Fat: 20g, Carbs: 15g\n\n*   **Lunch (1:00 PM):** Grilled chicken and vegetable plate\n    - Chicken breast (200g)\n    - Roasted brussels sprouts (150g)\n    - Cauliflower rice (100g)\n    - Olive oil dressing (15g)\n    *   Protein: 50g, Fat: 25g, Carbs: 30g\n\n*   **Afternoon Snack (4:00 PM):** Protein-rich low-carb option\n    - Turkey slices (100g)\n    - Cucumber (100g)\n    - Almond butter (20g)\n    *   Protein: 25g, Fat: 15g, Carbs: 10g\n\n*   **Dinner (7:00 PM):** Beef and vegetable stir-fry\n    - Lean beef (180g)\n    - Broccoli (200g)\n    - Zucchini noodles (150g)\n    - Coconut oil (15g)\n    *   Protein: 40g, Fat: 25g, Carbs: 25g\n\n*   **Evening Snack (9:00 PM):** Protein-rich recovery\n    - Beef jerky (50g)\n    - Almonds (20g)\n    *   Protein: 15g, Fat: 10g, Carbs: 5g\n\n**Nutritional Considerations:**\n- Completely lactose-free to accommodate intolerance\n- No shellfish\n- Low-carb approach supporting muscle gain\n- High protein intake\n- Healthy fat sources\n- Budget-friendly whole food options\n\n**Hydration Recommendation:**\n- Minimum 3-4 liters of water throughout the day\n\nThis meal plan is specifically designed for a 182cm, 85kg athlete focusing on muscle gain with a low-carb nutritional strategy, while respecting dietary restrictions.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "182",
+        "weight": "85",
+        "goal": "muscle gain with low-carb nutrition strategy",
+        "restrictions": "lactose intolerant, no shellfish"
+      },
+      "solution_criteria": [
+        "Validate input data types are correct",
+        "Handle dietary restrictions accurately",
+        "Generate nutritionally appropriate recommendation",
+        "Ensure input parsing is robust"
+      ],
+      "task_description": "",
+      "scenario": "Validate input parsing and error handling for malformed or incorrectly formatted data"
+    },
+    "score": 8,
+    "reasoning": "The solution meets all mandatory requirements by providing a complete daily meal plan with caloric total, macronutrient breakdown, specific meals, portions, and timing. It successfully handles the athlete's dietary restrictions and nutritional goals. While not perfect, the solution comprehensively addresses the core task requirements."
+  },
+  {
+    "output": "Based on the athlete's information, here's a tailored meal plan:\n\n**Calorie Target:** Approximately 2,800 calories\n**Macronutrient Breakdown:** Protein (160g), Fat (85g), Carbs (380g)\n\n**Meal Plan:**\n\n**Breakfast (7:00 AM):** \n- Quinoa porridge (100g dry weight) with chia seeds (15g)\n- Banana (120g)\n- Almond milk smoothie (240ml)\n- Grilled chicken breast (100g)\n    - Protein: 35g, Fat: 20g, Carbs: 75g\n\n**Mid-Morning Snack (10:00 AM):**\n- Turkey breast slices (60g)\n- Rice cakes (40g)\n- Avocado (50g)\n    - Protein: 15g, Fat: 18g, Carbs: 30g\n\n**Lunch (1:00 PM):**\n- Grilled chicken breast (150g)\n- Sweet potato (200g)\n- Mixed green salad (200g)\n- Olive oil dressing (30g)\n    - Protein: 45g, Fat: 22g, Carbs: 90g\n\n**Post-Workout Shake (4:00 PM):**\n- Pea protein powder (30g)\n- Coconut water (240ml)\n- Frozen mixed berries (100g)\n    - Protein: 25g, Fat: 5g, Carbs: 40g\n\n**Dinner (7:00 PM):**\n- Baked white fish (150g)\n- Quinoa (100g dry weight)\n- Roasted vegetables (250g)\n- Almond slivers (15g)\n    - Protein: 40g, Fat: 20g, Carbs: 85g\n\n**Evening Snack (9:00 PM):**\n- Egg white omelet (100g)\n- Spinach (50g)\n- Pumpkin seeds (20g)\n    - Protein: 20g, Fat: 10g, Carbs: 20g\n\n**Key Considerations:**\n- Completely lactose-free\n- No red meat\n- High protein for muscle gain\n- Balanced macronutrients\n- Whole food sources\n- Budget-friendly ingredients\n\n**Nutritional Notes:**\n- Focuses on lean proteins (chicken, fish, turkey)\n- Uses plant-based protein sources\n- Includes healthy fats from avocado, nuts, seeds\n- Complex carbohydrates for sustained energy\n\nThis meal plan is specifically designed to support muscle gain while accommodating the athlete's dietary restrictions, providing balanced nutrition throughout the day.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "172",
+        "weight": "68",
+        "goal": "muscle gain with minimal body fat increase",
+        "restrictions": "lactose intolerant, no red meat"
+      },
+      "solution_criteria": [
+        "Provide a nutrition plan matching athlete's specific height and weight",
+        "Address goal of muscle gain while considering dietary restrictions",
+        "Recommend protein sources compatible with lactose intolerance",
+        "Calculate appropriate caloric surplus for muscle development"
+      ],
+      "task_description": "",
+      "scenario": "Validate handling of extremely minimal input data"
+    },
+    "score": 9,
+    "reasoning": "The solution meets all mandatory requirements by providing a structured meal plan with exact caloric intake (2,800 calories), macronutrient breakdown (160g protein, 85g fat, 380g carbs), and detailed meals with precise foods, portions, and timing. It successfully addresses the athlete's dietary restrictions and muscle gain goal. While comprehensive, there are minor areas where the plan could be more personalized."
+  },
+  {
+    "output": "Based on the provided athlete information, here's a comprehensive one-day meal plan:\n\n**Athlete Profile: Muscle Gain with Low-Carb Approach**\n\n* **Daily Calorie Target:** 2,800 calories\n* **Macronutrient Breakdown:** \n  - Protein: 180g (25%)\n  - Fat: 130g (42%)\n  - Carbs: 200g (33%)\n\n**Meal Plan:**\n\n* **Breakfast (7:00 AM):** Egg White Scramble\n  - Egg whites (200g)\n  - Spinach (50g)\n  - Avocado (50g)\n  - Almond butter (20g)\n  - Protein: 35g, Fat: 25g, Carbs: 15g\n\n* **Mid-Morning Snack (10:00 AM):** Protein Shake\n  - Pea protein powder (40g)\n  - Coconut milk (250ml)\n  - Chia seeds (15g)\n  - Protein: 30g, Fat: 20g, Carbs: 10g\n\n* **Lunch (1:00 PM):** Grilled Chicken Power Bowl\n  - Chicken breast (150g)\n  - Mixed greens (100g)\n  - Cauliflower rice (150g)\n  - Olive oil (15ml)\n  - Almonds (20g)\n  - Protein: 40g, Fat: 25g, Carbs: 30g\n\n* **Pre-Workout Snack (4:00 PM):** Turkey and Nuts\n  - Turkey breast slices (100g)\n  - Mixed nuts (30g)\n  - Protein: 25g, Fat: 20g, Carbs: 10g\n\n* **Post-Workout Dinner (7:00 PM):** Baked Cod with Vegetables\n  - Cod fillet (180g)\n  - Roasted Brussels sprouts (150g)\n  - Zucchini (100g)\n  - Coconut oil (15ml)\n  - Protein: 40g, Fat: 30g, Carbs: 25g\n\n* **Evening Snack (9:00 PM):** Protein-Rich Nightcap\n  - Casein protein powder (40g)\n  - Almond milk (250ml)\n  - Pumpkin seeds (15g)\n  - Protein: 30g, Fat: 15g, Carbs: 10g\n\n**Key Considerations:**\n- Completely lactose-free\n- No red meat\n- Low-carb approach\n- High protein for muscle gain\n- Healthy fat sources\n- Budget-friendly protein options (eggs, chicken, turkey, fish)\n\n**Hydration:** Aim for 3-4 liters of water throughout the day\n\n**Supplements Recommendation:**\n- Pea protein powder\n- Omega-3 supplement\n- Vitamin D\n\nThis meal plan is tailored to meet the specific dietary restrictions while supporting muscle gain through a low-carb, high-protein approach.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": 185,
+        "weight": 82,
+        "goal": "muscle gain with low-carb approach",
+        "restrictions": "lactose intolerant, no red meat"
+      },
+      "solution_criteria": [
+        "Provide nutritionally balanced meal plan",
+        "Account for athlete's specific dietary constraints",
+        "Support muscle gain goal with recommended protein intake",
+        "Ensure caloric surplus aligned with body metrics"
+      ],
+      "task_description": "",
+      "scenario": "Test edge case scenarios with unexpected data type combinations"
+    },
+    "score": 8,
+    "reasoning": "The solution meets all mandatory requirements by providing a detailed daily meal plan with exact caloric intake (2,800 calories), macronutrient breakdown, specific foods, portions, and meal timing. The plan successfully addresses the athlete's muscle gain goal and dietary constraints while maintaining a low-carb approach. Minor refinements could improve nutritional diversity and precision."
+  },
+  {
+    "output": "Based on the provided athlete information, here's a tailored meal plan:\n\n**Calorie Target:** Approximately 3000 calories\n**Macronutrient Breakdown:** Protein (180g), Fat (90g), Carbs (375g)\n\n**Meal Plan for Vegetarian, Lactose-Intolerant Athlete:**\n\n*   **Breakfast (7:00 AM):** Tofu scramble (200g firm tofu) with spinach (100g), bell peppers (50g), served with quinoa toast (2 slices, 100g) and avocado (75g).\n    *   Protein: 35g, Fat: 25g, Carbs: 65g\n    *   Calories: 550\n\n*   **Mid-Morning Protein Smoothie (10:00 AM):** Plant-based protein powder (30g), banana (120g), almond milk (250ml), chia seeds (15g), and mixed berries (100g).\n    *   Protein: 35g, Fat: 15g, Carbs: 50g\n    *   Calories: 450\n\n*   **Lunch (1:00 PM):** Lentil and chickpea salad (150g mixed legumes) with mixed greens (200g), roasted sweet potato (150g), pumpkin seeds (20g), olive oil dressing (30g).\n    *   Protein: 40g, Fat: 20g, Carbs: 90g\n    *   Calories: 650\n\n*   **Pre-Workout Snack (4:00 PM):** Homemade energy balls (2 balls, 60g) made with dates, almonds, and hemp protein.\n    *   Protein: 15g, Fat: 10g, Carbs: 35g\n    *   Calories: 300\n\n*   **Post-Workout Meal (7:00 PM):** Tempeh stir-fry (200g tempeh) with brown rice (150g dry weight), mixed vegetables (250g), sesame seeds (15g), and soy sauce.\n    *   Protein: 45g, Fat: 20g, Carbs: 120g\n    *   Calories: 700\n\n*   **Evening Protein Snack (9:00 PM):** Edamame (150g) with nutritional yeast, hemp seeds (20g).\n    *   Protein: 25g, Fat: 10g, Carbs: 30g\n    *   Calories: 350\n\n**Additional Notes:**\n- All meals are vegetarian and lactose-free\n- High protein sources from plant-based proteins\n- Balanced macronutrients to support muscle growth\n- Varied nutrient sources to prevent deficiencies\n\n**Supplements Recommendation:**\n- Vitamin B12\n- Vitamin D\n- Omega-3 (algae-based)\n- Iron supplement\n\nThis meal plan is designed to help the athlete build lean muscle mass while adhering to vegetarian and lactose-intolerant dietary restrictions, providing balanced nutrition and sufficient calories.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "185",
+        "weight": "82",
+        "goal": "Build lean muscle mass while maintaining low body fat percentage",
+        "restrictions": "Vegetarian diet, lactose intolerant"
+      },
+      "solution_criteria": [
+        "Provide a nutritionally balanced meal plan",
+        "Ensure protein intake meets muscle building requirements",
+        "Account for vegetarian and lactose-free dietary needs"
+      ],
+      "task_description": "",
+      "scenario": "Examine performance under high-variability input scenarios"
+    },
+    "score": 9,
+    "reasoning": "The solution meets all mandatory requirements by providing a complete daily meal plan with exact caloric intake (3000 calories), precise macronutrient breakdown (180g protein, 90g fat, 375g carbs), and detailed meals with specific foods, portions, and timing. The plan successfully addresses the athlete's dietary restrictions while targeting muscle building goals. Minor improvements could enhance nutritional completeness."
+  },
+  {
+    "output": "Based on the athlete's information, here's a tailored one-day meal plan:\n\n**Calorie Target:** Approximately 3,500 calories\n**Macronutrient Breakdown:** Protein (220g), Fat (120g), Carbs (400g)\n\n**Meal Plan:**\n\n**Breakfast (6:30 AM):** \n- Egg white and whole egg scramble (3 whole eggs, 4 egg whites) (250g)\n- Gluten-free oats with almond milk (80g dry oats, 240ml almond milk)\n- Mixed berries (100g)\n- Almond butter (30g)\n    * Protein: 45g, Fat: 25g, Carbs: 70g\n\n**Mid-Morning Pre-Workout Snack (9:00 AM):**\n- Vegan protein shake with pea protein (60g powder)\n- Banana (120g)\n- Chia seeds (15g)\n    * Protein: 50g, Fat: 15g, Carbs: 40g\n\n**Post-Workout Lunch (12:00 PM):**\n- Grilled chicken breast (200g)\n- Sweet potato (150g)\n- Steamed broccoli (200g)\n- Olive oil dressing (20g)\n    * Protein: 50g, Fat: 25g, Carbs: 100g\n\n**Afternoon Snack (3:00 PM):**\n- Salmon jerky (50g)\n- Rice cakes (60g)\n- Avocado (100g)\n    * Protein: 25g, Fat: 20g, Carbs: 50g\n\n**Dinner (6:30 PM):**\n- Lean beef sirloin (250g)\n- Quinoa (100g dry weight)\n- Roasted asparagus (150g)\n- Coconut oil (15g)\n    * Protein: 40g, Fat: 30g, Carbs: 90g\n\n**Evening Protein Shake (9:00 PM):**\n- Vegan protein blend (50g)\n- Almond milk (240ml)\n- Frozen mixed berries (100g)\n    * Protein: 40g, Fat: 10g, Carbs: 50g\n\n**Key Considerations:**\n- 100% dairy-free to accommodate lactose intolerance\n- High protein sources to support muscle building\n- Balanced macronutrients for powerlifting performance\n- Dairy alternatives like almond milk and vegan protein\n- Nutrient-dense whole foods\n\n**Nutritional Strategy:**\n- Focuses on lean proteins\n- Includes complex carbohydrates\n- Healthy fats from nuts, seeds, and oils\n- Supports muscle growth and recovery\n\nThis meal plan is specifically designed for a powerlifter with lactose intolerance, providing high-quality nutrition to support muscle mass and performance.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "192",
+        "weight": "98",
+        "goal": "Build muscle mass while maintaining low body fat percentage for competitive powerlifting",
+        "restrictions": "Lactose intolerant, requires high-protein diet with dairy alternatives"
+      },
+      "solution_criteria": [
+        "Provide nutritional plan that meets high protein requirements",
+        "Account for athlete's specific dietary restrictions",
+        "Design nutrition strategy supporting muscle growth and performance"
+      ],
+      "task_description": "",
+      "scenario": "Test system's ability to gracefully manage inputs exceeding typical complexity thresholds"
+    },
+    "score": 9,
+    "reasoning": "The solution meets all mandatory requirements by providing a detailed daily nutrition plan with exact caloric total (3,500), macronutrient breakdown, specific meals, portions, and timing. The plan successfully addresses the athlete's lactose intolerance and powerlifting muscle-building goals through strategic food selection and nutrient timing."
+  },
+  {
+    "output": "Based on the athlete's specific requirements, here's a comprehensive one-day meal plan:\n\n**Athlete Meal Plan for Extreme Muscle Mass**\n\n**Calorie Target:** Approximately 4,500 calories\n**Macronutrient Breakdown:** \n- Protein: 350g (31%)\n- Fat: 125g (25%)\n- Carbs: 525g (44%)\n\n**Meal Plan:**\n\n**Breakfast (6:30 AM):** High-Protein Gluten-Free Power Meal\n- Quinoa porridge (100g dry weight)\n- Egg whites (200g, 10 egg whites)\n- Almond butter (30g)\n- Mixed berries (150g)\n- Coconut milk (240ml)\n- Protein: 65g, Fat: 25g, Carbs: 90g\n\n**Mid-Morning Pre-Workout Snack (9:00 AM):**\n- Gluten-free rice cakes (60g)\n- Grilled chicken breast (100g)\n- Avocado (50g)\n- Protein: 40g, Fat: 20g, Carbs: 45g\n\n**Post-Workout Meal (11:30 AM):**\n- Lean turkey breast (200g)\n- Sweet potato (150g)\n- Spinach (100g)\n- Olive oil (15ml)\n- Protein: 60g, Fat: 15g, Carbs: 120g\n\n**Afternoon Meal (2:30 PM):**\n- Wild-caught salmon (180g)\n- Cauliflower rice (150g)\n- Asparagus (100g)\n- Coconut oil (15ml)\n- Protein: 50g, Fat: 25g, Carbs: 60g\n\n**Evening Meal (6:00 PM):**\n- Grass-fed beef (200g)\n- Quinoa (100g dry weight)\n- Roasted vegetables (200g mix of broccoli, zucchini)\n- Protein: 70g, Fat: 30g, Carbs: 150g\n\n**Late Evening Protein Shake (9:00 PM):**\n- Pea protein isolate (60g)\n- Almond milk (240ml)\n- Banana (100g)\n- Almond butter (20g)\n- Protein: 65g, Fat: 10g, Carbs: 60g\n\n**Nutritional Considerations:**\n- Completely dairy-free to accommodate lactose intolerance\n- 100% gluten-free ingredients\n- High protein for muscle building\n- Complex carbohydrates for sustained energy\n- Healthy fats from sources like avocado, nuts, and olive oil\n\n**Supplementation Recommendation:**\n- Gluten-free, lactose-free protein powder\n- Creatine monohydrate\n- Multivitamin\n- Omega-3 fish oil\n\n**Budget-Friendly Tips:**\n- Buy proteins in bulk\n- Purchase frozen vegetables\n- Use cheaper protein sources like eggs and chicken\n- Buy seasonal fruits and vegetables\n\n**Hydration:** \n- Minimum 4-5 liters of water daily\n- Electrolyte supplementation recommended\n\nThis meal plan is strategically designed to support extreme muscle mass building while strictly adhering to the athlete's dietary restrictions of no dairy and no gluten.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "198",
+        "weight": "112",
+        "goal": "Build extreme muscle mass while maintaining low body fat percentage for competitive bodybuilding",
+        "restrictions": "Severe lactose intolerance, no dairy products allowed; must avoid gluten-containing foods"
+      },
+      "solution_criteria": [
+        "Provide a nutritionally complete meal plan",
+        "Accommodate specified dietary restrictions",
+        "Support muscle hypertrophy and performance goals",
+        "Ensure adequate protein intake for body composition target"
+      ],
+      "task_description": "",
+      "scenario": "Verify performance with extremely long or complex input structures"
+    },
+    "score": 9,
+    "reasoning": "The solution meets all mandatory requirements with a meticulously structured meal plan. It provides exact caloric targets (4,500 calories), precise macronutrient ratios, detailed meal compositions, and strictly adheres to the specified dietary restrictions. The plan demonstrates a strategic approach to muscle hypertrophy while avoiding dairy and gluten."
+  },
+  {
+    "output": "Based on the provided athlete information and guidelines, here's a comprehensive meal plan:\n\n**Athlete Profile: Marathon Preparation with Halal and Vegetarian Dietary Constraints**\n\n**Calorie Target:** Approximately 2,800 calories\n**Macronutrient Breakdown:** \n- Protein: 160g\n- Fat: 85g\n- Carbohydrates: 390g\n\n**Meal Plan:**\n\n**Breakfast (6:30 AM):** \n- Vegetarian Halal Protein Porridge\n  - Quinoa porridge (100g dry weight)\n  - Mixed nuts (30g)\n  - Chia seeds (15g)\n  - Plant-based protein powder (30g)\n  - Fresh berries (100g)\n  - Coconut milk (240g)\n- Protein: 35g, Fat: 22g, Carbs: 75g\n\n**Mid-Morning Snack (10:00 AM):**\n- Protein-rich Smoothie\n  - Tofu-based protein smoothie (200g)\n  - Spinach (50g)\n  - Banana (120g)\n  - Almond butter (20g)\n- Protein: 25g, Fat: 15g, Carbs: 40g\n\n**Lunch (1:00 PM):**\n- Vegetarian Halal Protein Bowl\n  - Lentil and chickpea mix (200g)\n  - Roasted vegetables (200g)\n  - Quinoa (75g dry weight)\n  - Olive oil dressing (30g)\n- Protein: 40g, Fat: 18g, Carbs: 95g\n\n**Afternoon Pre-Training Snack (4:00 PM):**\n- Energy-Boosting Snack\n  - Dates (50g)\n  - Nuts mix (30g)\n  - Plant-based protein shake (30g powder)\n- Protein: 20g, Fat: 15g, Carbs: 50g\n\n**Post-Training Dinner (7:30 PM):**\n- Protein-Packed Vegetarian Meal\n  - Tempeh stir-fry (150g)\n  - Mixed vegetables (250g)\n  - Brown rice (100g dry weight)\n  - Tahini sauce (40g)\n- Protein: 35g, Fat: 20g, Carbs: 100g\n\n**Evening Recovery Snack (9:30 PM):**\n- Muscle Recovery Snack\n  - Greek yogurt alternative (plant-based, 170g)\n  - Granola (30g)\n  - Sliced almonds (15g)\n- Protein: 15g, Fat: 10g, Carbs: 30g\n\n**Nutritional Considerations:**\n- Meets Halal and vegetarian dietary restrictions\n- High in plant-based proteins\n- Balanced macronutrient profile\n- Supports marathon training and muscle maintenance\n- Includes nutrient-dense, whole food sources\n\n**Hydration:** Aim for 3-4 liters of water throughout the day, adjusting for training intensity and weather conditions.\n\n**Budget-Friendly Tips:**\n- Buy nuts, seeds, and grains in bulk\n- Use seasonal vegetables\n- Opt for frozen berries when fresh are expensive\n- Purchase plant-based proteins in larger quantities\n\nThis meal plan provides a comprehensive nutritional approach tailored to the athlete's specific requirements, focusing on performance, dietary restrictions, and overall health.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "178",
+        "weight": "75",
+        "goal": "Prepare for a marathon while maintaining muscle mass in multiple cultural dietary contexts",
+        "restrictions": "Halal and vegetarian-compatible nutrition plan"
+      },
+      "solution_criteria": [
+        "Generate nutrition strategy accommodating cultural dietary requirements",
+        "Balance protein intake for muscle preservation during endurance training",
+        "Provide culturally sensitive meal recommendations"
+      ],
+      "task_description": "",
+      "scenario": "Assess handling of multilingual or cross-cultural input variations"
+    },
+    "score": 9,
+    "reasoning": "The solution thoroughly addresses the mandatory requirements by providing a complete daily nutrition strategy with exact caloric intake (2,800 calories), precise macronutrient breakdown, and detailed meal plan with specific foods, portions, and timing. The plan successfully accommodates Halal and vegetarian constraints while supporting marathon training nutrition needs."
+  },
+  {
+    "output": "Here's a one-day meal plan for the athlete with the specified requirements:\n\n**Athlete Profile Analysis:**\n- Daily Calorie Target: Approximately 3100 calories (based on height, weight, and muscle gain goal)\n- Macronutrient Breakdown: Protein (180g), Fat (105g), Carbs (390g)\n\n**Gluten-Free, High-Protein Muscle Gain Meal Plan \u2668\ufe0f**\n\n**Breakfast (6:30 AM):** \ud83e\udd51 Avocado Protein Scramble \u2668\ufe0f\n- Egg whites (150g)\n- Whole eggs (60g, 2 eggs)\n- Avocado (100g) \ud83e\udd51\n- Sweet potato hash (100g)\n- Spinach (50g)\n- Gluten-free spices \ud83c\udf36\ufe0f\n- Protein: 35g, Fat: 22g, Carbs: 45g\n\n**Mid-Morning Snack (10:00 AM):** \ud83e\udd51 Protein Smoothie \u2668\ufe0f\n- Gluten-free protein powder (40g)\n- Almond milk (250ml)\n- Banana (120g)\n- Chia seeds (15g)\n- Almond butter (30g)\n- Protein: 30g, Fat: 18g, Carbs: 50g\n\n**Lunch (1:00 PM):** \ud83c\udf36\ufe0f Spicy Chicken Bowl \u2668\ufe0f\n- Grilled chicken breast (200g)\n- Cauliflower rice (150g)\n- Roasted vegetables (200g)\n- Olive oil (15g)\n- Chili spices \ud83c\udf36\ufe0f\n- Protein: 45g, Fat: 20g, Carbs: 80g\n\n**Post-Workout Snack (4:00 PM):** Recovery Protein Plate \ud83e\udd51\n- Gluten-free turkey slices (100g)\n- Avocado (80g) \ud83e\udd51\n- Mixed nuts (30g)\n- Cucumber slices (100g)\n- Protein: 25g, Fat: 25g, Carbs: 30g\n\n**Dinner (7:00 PM):** \u2668\ufe0f Salmon Power Plate \ud83c\udf36\ufe0f\n- Wild-caught salmon (180g)\n- Quinoa (100g)\n- Roasted Brussels sprouts (150g)\n- Coconut oil (10g)\n- Spicy seasoning \ud83c\udf36\ufe0f\n- Protein: 40g, Fat: 20g, Carbs: 180g\n\n**Evening Protein Snack (9:30 PM):** \n- Egg white protein shake (50g)\n- Almond milk (200ml)\n- Protein: 25g, Fat: 5g, Carbs: 15g\n\n**Nutritional Highlights:**\n- Completely gluten-free\n- Lactose-free alternatives used\n- High-protein for muscle gain\n- Incorporates \ud83e\udd51 and \ud83c\udf36\ufe0f as requested\n- Budget-friendly whole food sources\n\n**Hydration Recommendation:**\n- Water intake: Minimum 3-4 liters per day\n- Electrolyte supplementation recommended\n\n**Key Adaptations:**\n- Gluten-free grains (quinoa, cauliflower rice)\n- Lactose-free protein sources\n- High-protein options for muscle gain\n- Spicy and avocado elements integrated\n\nNote: Consult a registered dietitian for personalized advice and potential supplementation needs.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "185.5",
+        "weight": "82.3",
+        "goal": "Muscle gain with special diet containing \ud83c\udf36\ufe0f and \ud83e\udd51 symbols",
+        "restrictions": "Gluten-free, lactose intolerant, requires high protein intake with \u2668\ufe0f emoji"
+      },
+      "solution_criteria": [
+        "Correctly process Unicode symbols in goal and restrictions",
+        "Validate numerical inputs for height and weight",
+        "Generate nutrition plan accommodating specified dietary restrictions"
+      ],
+      "task_description": "",
+      "scenario": "Test processing of inputs containing special characters and Unicode symbols"
+    },
+    "score": 9,
+    "reasoning": "The solution successfully addresses all mandatory requirements by providing a detailed nutrition plan with exact meals, portions, timing, daily caloric total (approximately 3100 calories), and macronutrient breakdown. It incorporates Unicode symbols from the original goal/restrictions, validates nutritional needs based on height/weight, and creates a diet accommodating specified dietary restrictions."
+  }
+]

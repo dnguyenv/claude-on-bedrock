@@ -1,0 +1,11 @@
+[project]
+name = "claude-on-bedrock"
+version = "0.1.0"
+description = "Local development with Claude models via AWS Bedrock"
+requires-python = ">=3.12"
+dependencies = [
+    "boto3",
+    "anthropic[bedrock]",
+    "jupyterlab",
+    "ipykernel",
+]

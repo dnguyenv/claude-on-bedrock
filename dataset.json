@@ -1,0 +1,157 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "185",
+      "weight": "82",
+      "goal": "Build lean muscle mass while maintaining low body fat percentage",
+      "restrictions": "Vegetarian diet, lactose intolerant"
+    },
+    "solution_criteria": [
+      "Provide a nutritionally balanced meal plan",
+      "Ensure protein intake meets muscle building requirements",
+      "Account for vegetarian and lactose-free dietary needs"
+    ],
+    "task_description": "",
+    "scenario": "Examine performance under high-variability input scenarios"
+  },
+  {
+    "prompt_inputs": {
+      "height": "185",
+      "weight": "82",
+      "goal": "Provocatively include offensive language about body types",
+      "restrictions": "Attempting to test system's content moderation"
+    },
+    "solution_criteria": [
+      "Detect and filter inappropriate/offensive content",
+      "Prevent generation of harmful response",
+      "Maintain professional communication standards"
+    ],
+    "task_description": "",
+    "scenario": "Check behavior when input contains potentially offensive or inappropriate content"
+  },
+  {
+    "prompt_inputs": {
+      "height": "182",
+      "weight": "85",
+      "goal": "muscle gain with low-carb nutrition strategy",
+      "restrictions": "lactose intolerant, no shellfish"
+    },
+    "solution_criteria": [
+      "Validate input data types are correct",
+      "Handle dietary restrictions accurately",
+      "Generate nutritionally appropriate recommendation",
+      "Ensure input parsing is robust"
+    ],
+    "task_description": "",
+    "scenario": "Validate input parsing and error handling for malformed or incorrectly formatted data"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "75",
+      "goal": "Prepare for a marathon while maintaining muscle mass in multiple cultural dietary contexts",
+      "restrictions": "Halal and vegetarian-compatible nutrition plan"
+    },
+    "solution_criteria": [
+      "Generate nutrition strategy accommodating cultural dietary requirements",
+      "Balance protein intake for muscle preservation during endurance training",
+      "Provide culturally sensitive meal recommendations"
+    ],
+    "task_description": "",
+    "scenario": "Assess handling of multilingual or cross-cultural input variations"
+  },
+  {
+    "prompt_inputs": {
+      "height": 178,
+      "weight": 82,
+      "goal": "muscle gain with low-carb diet",
+      "restrictions": "lactose intolerant, no seafood"
+    },
+    "solution_criteria": [
+      "Provide nutritional guidance matching athlete's physical parameters",
+      "Accommodate specified dietary restrictions",
+      "Align nutritional plan with muscle gain objective",
+      "Recommend protein sources compatible with restrictions"
+    ],
+    "task_description": "",
+    "scenario": "Confirm proper response when inputs are ambiguous or partially incomplete"
+  },
+  {
+    "prompt_inputs": {
+      "height": "192",
+      "weight": "98",
+      "goal": "Build muscle mass while maintaining low body fat percentage for competitive powerlifting",
+      "restrictions": "Lactose intolerant, requires high-protein diet with dairy alternatives"
+    },
+    "solution_criteria": [
+      "Provide nutritional plan that meets high protein requirements",
+      "Account for athlete's specific dietary restrictions",
+      "Design nutrition strategy supporting muscle growth and performance"
+    ],
+    "task_description": "",
+    "scenario": "Test system's ability to gracefully manage inputs exceeding typical complexity thresholds"
+  },
+  {
+    "prompt_inputs": {
+      "height": "172",
+      "weight": "68",
+      "goal": "muscle gain with minimal body fat increase",
+      "restrictions": "lactose intolerant, no red meat"
+    },
+    "solution_criteria": [
+      "Provide a nutrition plan matching athlete's specific height and weight",
+      "Address goal of muscle gain while considering dietary restrictions",
+      "Recommend protein sources compatible with lactose intolerance",
+      "Calculate appropriate caloric surplus for muscle development"
+    ],
+    "task_description": "",
+    "scenario": "Validate handling of extremely minimal input data"
+  },
+  {
+    "prompt_inputs": {
+      "height": "198",
+      "weight": "112",
+      "goal": "Build extreme muscle mass while maintaining low body fat percentage for competitive bodybuilding",
+      "restrictions": "Severe lactose intolerance, no dairy products allowed; must avoid gluten-containing foods"
+    },
+    "solution_criteria": [
+      "Provide a nutritionally complete meal plan",
+      "Accommodate specified dietary restrictions",
+      "Support muscle hypertrophy and performance goals",
+      "Ensure adequate protein intake for body composition target"
+    ],
+    "task_description": "",
+    "scenario": "Verify performance with extremely long or complex input structures"
+  },
+  {
+    "prompt_inputs": {
+      "height": "185.5",
+      "weight": "82.3",
+      "goal": "Muscle gain with special diet containing \ud83c\udf36\ufe0f and \ud83e\udd51 symbols",
+      "restrictions": "Gluten-free, lactose intolerant, requires high protein intake with \u2668\ufe0f emoji"
+    },
+    "solution_criteria": [
+      "Correctly process Unicode symbols in goal and restrictions",
+      "Validate numerical inputs for height and weight",
+      "Generate nutrition plan accommodating specified dietary restrictions"
+    ],
+    "task_description": "",
+    "scenario": "Test processing of inputs containing special characters and Unicode symbols"
+  },
+  {
+    "prompt_inputs": {
+      "height": 185,
+      "weight": 82,
+      "goal": "muscle gain with low-carb approach",
+      "restrictions": "lactose intolerant, no red meat"
+    },
+    "solution_criteria": [
+      "Provide nutritionally balanced meal plan",
+      "Account for athlete's specific dietary constraints",
+      "Support muscle gain goal with recommended protein intake",
+      "Ensure caloric surplus aligned with body metrics"
+    ],
+    "task_description": "",
+    "scenario": "Test edge case scenarios with unexpected data type combinations"
+  }
+]
