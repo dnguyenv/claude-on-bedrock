@@ -35,8 +35,18 @@ def document_path_to_markdown(
     >>> document_path_to_markdown("./notes.docx")
     "# Notes\\n\\n- Item one\\n- Item two"
     """
+    SUPPORTED_EXTENSIONS = {"pdf", "docx"}
+
+    if os.path.isdir(file_path):
+        raise ValueError(f"Path is a directory, not a file: {file_path}")
+
     _, ext = os.path.splitext(file_path)
-    file_type = ext.lstrip(".")
+    file_type = ext.lstrip(".").lower()
+
+    if file_type not in SUPPORTED_EXTENSIONS:
+        raise ValueError(
+            f"Unsupported file type '.{file_type}'. Supported: {', '.join(SUPPORTED_EXTENSIONS)}"
+        )
 
     with open(file_path, "rb") as f:
         binary_data = f.read()

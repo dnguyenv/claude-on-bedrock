@@ -75,3 +75,31 @@ class TestDocumentPathToMarkdown:
         """Test that a missing file raises FileNotFoundError."""
         with pytest.raises(FileNotFoundError):
             document_path_to_markdown("/nonexistent/path/file.pdf")
+
+    def test_unsupported_extension_raises(self, tmp_path):
+        """Test that unsupported file types raise ValueError."""
+        txt_file = tmp_path / "notes.txt"
+        txt_file.write_text("hello")
+        with pytest.raises(ValueError):
+            document_path_to_markdown(str(txt_file))
+
+    def test_directory_path_raises(self, tmp_path):
+        """Test that passing a directory raises an error."""
+        with pytest.raises((IsADirectoryError, ValueError)):
+            document_path_to_markdown(str(tmp_path))
+
+    def test_empty_file_raises(self, tmp_path):
+        """Test that an empty file raises an error."""
+        empty_pdf = tmp_path / "empty.pdf"
+        empty_pdf.write_bytes(b"")
+        with pytest.raises(Exception):
+            document_path_to_markdown(str(empty_pdf))
+
+    def test_case_insensitive_extension(self, tmp_path):
+        """Test that uppercase extensions like .PDF are accepted."""
+        import shutil
+        upper_pdf = tmp_path / "doc.PDF"
+        shutil.copy(PDF_FIXTURE, upper_pdf)
+        result = document_path_to_markdown(str(upper_pdf))
+        assert isinstance(result, str)
+        assert len(result) > 0
